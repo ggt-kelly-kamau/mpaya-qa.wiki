@@ -24,8 +24,8 @@ Everything runs against a **local mock platform** that ships in the repo. No rea
 ## Quick start
 
 ```bash
-git clone https://github.com/ggt-kelly-kamau/mpaya-qa-assessment.git
-cd mpaya-qa-assessment
+git clone https://github.com/ggt-kelly-kamau/mpaya-qa.git
+cd mpaya-qa
 npm install
 npx playwright install chromium
 npm test

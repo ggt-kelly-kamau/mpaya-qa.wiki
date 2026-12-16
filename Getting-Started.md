@@ -8,8 +8,8 @@
 ## Install and run
 
 ```bash
-git clone https://github.com/ggt-kelly-kamau/mpaya-qa-assessment.git
-cd mpaya-qa-assessment
+git clone https://github.com/ggt-kelly-kamau/mpaya-qa.git
+cd mpaya-qa
 npm install
 npx playwright install chromium   # only needed for the UI tests
 npm test
